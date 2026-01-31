@@ -1,0 +1,26 @@
+{
+  "greeting": {
+    "keywords": ["hi", "hello", "hey"],
+    "response": "Hello! Welcome to customer support. How may I assist you today?"
+  },
+  "order_status": {
+    "keywords": ["order", "track", "status", "delay"],
+    "response": "Sure, I can help with your order. Please check the 'My Orders' section for current status."
+  },
+  "refund": {
+    "keywords": ["refund", "return", "money back"],
+    "response": "I understand your concern. Refunds are processed within 5–7 business days."
+  },
+  "payment_issue": {
+    "keywords": ["payment", "failed", "transaction", "debit", "credit"],
+    "response": "I’m sorry for the inconvenience. Please retry the payment or contact support if the issue persists."
+  },
+  "human_support": {
+    "keywords": ["agent", "human", "support", "complaint"],
+    "response": "I’m escalating this to a human support representative."
+  },
+  "goodbye": {
+    "keywords": ["bye", "exit", "quit"],
+    "response": "Thank you for contacting us. Have a great day!"
+  }
+}
